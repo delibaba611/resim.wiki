@@ -1,0 +1,1 @@
+Welcome to the resim wiki!![](https://s7.dosya.tc/server26/tlau90/4b9b8dd0-0508-483a-9fbd-b410516e74ed.jfif.html)
