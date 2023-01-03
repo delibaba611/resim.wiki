@@ -1,1 +1,1 @@
-https://www.hizliresim.com/1r8pqpy
+https://www.hizliresim.com/1r8pqpy ssm panel 
